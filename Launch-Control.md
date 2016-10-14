@@ -17,6 +17,16 @@ Usage:
 	stopp <proctype> <procname>
 `````
 
+### stopallp
+Stop all running Poetiq processes with `stopallp`. For example:
+`````
+$ stopallp
+2016.10.14T23:16:25.3N |INFO| -bash[26424] | - Stopping <discovery discovery1>
+2016.10.14T23:16:25.3N |INFO| -bash[26424] | - Stopping <gateway gateway1>
+2016.10.14T23:16:25.3N |INFO| -bash[26424] | - Stopping <hdb equitysim>
+2016.10.14T23:16:25.3N |INFO| -bash[26424] | - Stopping <housekeeping housekeeping1>
+`````
+
 ### queryp
 To see if a process is running run `queryp`:
 ````
