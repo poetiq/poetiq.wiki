@@ -1,4 +1,4 @@
-To control Poetiq processes load run `source bin/control.sh`.
+To control Poetiq processes run `source bin/control.sh`.
 
 ### startp
 To start a process run `startp`:
