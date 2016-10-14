@@ -64,7 +64,7 @@ WIP
 │   │           │       targetsz.q
 │   │           │       unit.q
 │   │           │
-│   │           ├───exchange
+│   │           ├───market
 │   │           │       fill100nexttrade.q
 │   │           │
 │   │           └───oms
