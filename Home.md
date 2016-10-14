@@ -48,7 +48,7 @@ The process subscribes signal (`signal) events from the tickerplant in order to 
 
 ### Order Management System (OMS) - _o.q_
 
-This process subscribes to target weight (`targetw) events and target size (`targetsz) events and generates order (`order) events.  Its input is a vector of weights or sizes and its output is a vector of orders by symbol.  To do this, it compares the newly received target weights, compares it with the current portfolio weights and then computes the difference.  It then looks up the current price for each symbol and total portfolio equity to determine the appropriate order size.  This will also incorporate the impact of a transaction cost model in the future.
+This process subscribes to target weight (\`targetw) events and target size (\`targetsz) events and generates order (`order) events.  Its input is a vector of weights or sizes and its output is a vector of orders by symbol.  To do this, it compares the newly received target weights, compares it with the current portfolio weights and then computes the difference.  It then looks up the current price for each symbol and total portfolio equity to determine the appropriate order size.  This will also incorporate the impact of a transaction cost model in the future.
 
 To do this it maintains connections to both the portfolio and fill simulator processes.  These connections are not via pub-sub but direct tcp/ip.
 
