@@ -72,12 +72,21 @@ Once you have run all of the relevant commands in separate terminal panes you sh
 
 If all is well, you should see a table with all of the above processes registered and running like this:
 
-Then head over to the window where you are running the back test feed process and type the command `run[]` to execute the run function and run the current strategy.  You will get a message saying 'feeding events' and then, assuming all is well, 'events fed', indicating that the test is finished.  It looks like this:
+[[images/poetiq_serversSERVERS.png]]
+
+Then head over to the window where you are running the backtest feed process and type the command `run[]` to execute the run function and run the current strategy.  You will get a message saying 'feeding events' and then, assuming all is well, 'events fed', indicating that the test is finished.  It looks like this:
+
+[[images/poetiq_run.png]]
 
 Finally, head over to the portfolio page and inspect the final state of the portfolio, weights and equity curve by using the variables positions, w and ec:
+
+[[images/poetiq_positions.png]]
 
 At present, as we have not made the swapping out of strategies fully modular, in order to use a different strategy you will have to change the code slightly in opt.q and r.q.  All you have to do is comment/uncomment the relevant lines like so:
 
 Single unit strategy:
 
+[[images/poetiq_singleunit.png]]
+
 Equal weight strategy:
+[[images/poetiq_equalweight.png]]
