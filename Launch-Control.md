@@ -46,3 +46,14 @@ Usage:
 	tailp <proctype> <procname> -t <out|err|usage> [-n <lines>] [-F]
 `````
 `proctype`, `procname` and type `-t` are mandatory parameters. Other options include number of lines to display and streaming of file `-F`.
+
+### listp
+To list all running Poetiq processes run `listp`. For example:
+`````
+$ listp
+PID    PROCTYPE      PROCNAME
+30680  hdb           equitysim
+30696  gateway       gateway1
+31490  discovery     discovery1
+31574  housekeeping  housekeeping1
+`````
