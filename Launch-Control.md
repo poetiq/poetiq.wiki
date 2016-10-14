@@ -52,8 +52,8 @@ To list all running Poetiq processes run `listp`. For example:
 `````
 $ listp
 PID    PROCTYPE      PROCNAME
-30680  hdb           equitysim
-30696  gateway       gateway1
 31490  discovery     discovery1
+30696  gateway       gateway1
+30680  hdb           equitysim
 31574  housekeeping  housekeeping1
 `````
