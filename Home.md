@@ -32,6 +32,8 @@ This maintains the time and the play/pause state during the backtest process.  I
 
 This is the main workhorse of the CEP system.  All events are fed through here and this process is therefore in charge of publishing new events to interested subscribers.
 
+From btunit.sh we have the following processes:
+
 ### HDB - _hdbstandard.q_
 
 This is the database process which contains historical data, trade tables, quote tables etc for calculating signals and simulating portfolio fills.
@@ -63,3 +65,19 @@ This process subscribes to fill events and does not generate any events of its o
 The final piece of the puzzle - this process is responsible for taking a preprocessed table of signals and feeding the information in row by row to the CEP engine.  The analyst can create a table of signals based on any strategy she likes, though the current 'strategy' simply produces a signal every time the price change changes direction.
 
 When a signal is processed from a row of the signal table then the update function (`upd) in the tickerplant is called while passing in a signal event and this sets the whole engine in motion.
+
+## Running a Backtest
+
+Once you have run all of the relevant commands in separate terminal panes you should confirm that everything is working by going to the pane where you are running the discovery process and typing the command `.servers.SERVERS`.
+
+If all is well, you should see a table with all of the above processes registered and running like this:
+
+Then head over to the window where you are running the back test feed process and type the command `run[]` to execute the run function and run the current strategy.  You will get a message saying 'feeding events' and then, assuming all is well, 'events fed', indicating that the test is finished.  It looks like this:
+
+Finally, head over to the portfolio page and inspect the final state of the portfolio, weights and equity curve by using the variables positions, w and ec:
+
+At present, as we have not made the swapping out of strategies fully modular, in order to use a different strategy you will have to change the code slightly in opt.q and r.q.  All you have to do is comment/uncomment the relevant lines like so:
+
+Single unit strategy:
+
+Equal weight strategy:
