@@ -8,7 +8,7 @@ Usage:
 	startp <proctype> <procname> [-w <size>] [--log <loglevel>] [--debug]  [--args <customargs>]
 `````
 The startup parameters for all processes are defined in `config/start.csv`.
-The `--debug` and `--args` flags are useful for debugging. Use the `--debug` flag to run the process in the foreground. The  flag `--args` can be used to append custom parameter to the start command, such as
+The `--debug` and `--args` flags are useful for debugging. Use the `--debug` flag to run the process in the foreground. The  flag `--args` can be used to append custom parameters to the start command, such as
 ````
 $ startp discovery discovery1 -debug -new_console:nc:t:'discovery'
 ````
