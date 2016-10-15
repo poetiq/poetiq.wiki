@@ -5,7 +5,7 @@ To start a process run `startp`:
 ````
 $ startp
 Usage:
-	startp <proctype> <procname> [-w <size>] [--log <loglevel>] [--debug]
+	startp <proctype> <procname> [-w <size>] [--log <loglevel>] [--debug]  [--args <customargs>]
 `````
 Use the `--debug` flag to run the process in the foreground. This is useful for debugging. The startup parameters for all processes are defined in `config/start.csv`.
 
