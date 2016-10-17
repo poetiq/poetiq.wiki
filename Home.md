@@ -78,7 +78,7 @@ Then head over to the window where you are running the backtest feed process and
 
 [[images/poetiq_run.png]]
 
-Finally, head over to the portfolio page and inspect the final state of the portfolio, weights and equity curve by using the variables positions, w and ec:
+Finally, head over to the portfolio process and inspect the final state of the portfolio, weights and equity curve by using the variables positions, w and ec:
 
 [[images/poetiq_positions.png]]
 
