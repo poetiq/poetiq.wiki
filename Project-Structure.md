@@ -14,8 +14,6 @@ WIP
 │
 ├───lib
 │
-├───sandbox
-│
 ├───src
 │   ├───alpha
 │   │       cl-deltas.q
